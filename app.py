@@ -374,5 +374,4 @@ st.caption(
 st.caption(
     "Note: This project uses randomly generated synthetic data "
     "for educational and demonstration purposes."
-    
 )
